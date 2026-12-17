@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+*.log
+*.zip
+*.mseed
+*.sac
+*.png
+!preview.png
+.vscode/
+.idea/
